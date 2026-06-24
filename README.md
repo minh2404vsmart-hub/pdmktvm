@@ -76,3 +76,25 @@ MPC: Xu hướng tiêu dùng biên ( 1 – MPS: Xu hướng tiết kiệm biên)
 MPM: Xu hướng nhập khẩu biên
 T: Thuế suất
 Số nhân thuế mT = −MPC. m
+_____________________________________________________________________________________
+LƯU Ý SIÊU LƯU Ý
+
+trong ngắn hạn, lạm phát giảm thì thất nghiệp tăng
+
+những yếu tố ảnh hưởng đến cầu và cung vôn vay:
+CẦU: +LN KỲ VỌNG, THUẾ TN DOANH NGHIỆP, MTR KINH DOANH, CHẤT LƯỢNG LAO ĐỘNG , THUẾ ĐẦU TƯ
+CUNG: TIẾT KIỆM, THU NHẬP QD, THUẾ, TRỢ CẤP, TIÊU DÙNG HỘ GD, THẶNG DƯ, THÂM HỤT, THU NHẬP DỰ TÍNH, THUẾ TN, THUẾ TIÊU DÙNG
+
+Khi nền kinh tế có tỷ lệ thất nghiệp cao và sản lượng giảm (dấu hiệu của suy thoái), Ngân hàng Trung ương cần thực hiện Chính sách tiền tệ mở rộng để kích thích kinh tế.Cơ chế: Tăng cung tiền => Giảm lãi suấtKhuyến khích đầu tư và tiêu dùng => Tăng tổng cầuTăng sản lượng và =>giảm thất nghiệp.
+
+Chính phủ chi tiền thì  Nền kinh tế tăng trưởng gấp bội (Số nhân). Khi kinh tế tăng tốt, doanh nghiệp đổ xô mua thêm máy móc (Gia tốc). Nhưng nếu chính phủ chi bằng cách vay nợ quá nhiều, lãi suất tăng sẽ bóp nghẹt doanh nghiệp tư nhân (Lấn át).
+
+thực chức: sẽ ntn, chuẩn tắc: nên ntn
+
+cầu vốn vay là nghịch giữa ls thực và đầu tư
+cung vốn vay là thuận giữa ls thực và tiết kiệm
+
+tăng cung tiền sẽ làm lãi suất giảm => đường tổng cầu dịch chuyển sang phải ( ngược lại ) 
+
+lãi suất thực sau thuế =  lãi suất dn sau thuế - lạm phát
+lãi suất danh nghĩa sau thuế = danh nghĩa trước thuế x ( 1 - tỷ suất thuế ) 
